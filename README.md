@@ -60,6 +60,17 @@ AI Engineering • Frontend Development • Graphic Design • Digital Experienc
 
 ## 🚀 Featured Projects
 
+### 🤖 UniPilot AI
+**Personal AI University Assistant & Academic Automation SaaS**
+
+My flagship AI project — a personal AI teacher and academic workspace designed to help university students learn, create and automate academic tasks.
+
+**Core capabilities:** AI tutoring • assignment generation • project assistance • presentation generation • document intelligence • RAG • quizzes • study planning • AI automation
+
+> 🚧 **UniPilot AI is currently under active development.** The GitHub repository will be linked here once the project repository is published.
+
+---
+
 ### ✈️ Airline Route Graph Explorer
 **Interactive graph analytics platform for airline networks, airports and routes.**
 
@@ -79,7 +90,7 @@ AI Engineering • Frontend Development • Graphic Design • Digital Experienc
 ---
 
 ### 🎨 Portfolio Website
-**My professional personal portfolio showcasing development, AI and design work.**
+**My professional personal portfolio showcasing AI engineering, frontend development and graphic design.**
 
 **Tech:** React • Vite • Tailwind CSS • Framer Motion • Express.js
 
@@ -88,18 +99,13 @@ AI Engineering • Frontend Development • Graphic Design • Digital Experienc
 
 ---
 
-## 🧩 Other Projects
+### 💡 Selected Academic & Development Work
 
-| Project | Technology | Focus |
-|---|---|---|
-| **QR Attendance System** | Flutter • Dart • Firebase | Mobile application |
-| **Lost & Found Platform** | PHP • MySQL • JavaScript | Full-stack web |
-| **Login Page** | HTML • CSS • JavaScript | Frontend UI |
-| **Admission Form** | HTML • CSS • PHP | Web forms |
+- **QR Attendance System** — Flutter • Dart • Firebase
+- **Lost & Found Platform** — PHP • MySQL • JavaScript
+- **Admission Form** — HTML • CSS • PHP
 
-> I keep the profile focused on projects that best represent my current professional direction.
-
----
+> These projects are kept secondary so the profile remains focused on my strongest professional work.
 
 ## 🛠️ Tech Stack
 
