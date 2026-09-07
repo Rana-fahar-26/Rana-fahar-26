@@ -1,158 +1,146 @@
 <div align="center">
 
-# 👋 Hi, I'm Fahar Inam Rana
+# Fahar Inam Rana
 
-### 🤖 AI Engineer • Full-Stack Developer • Frontend Developer
+### AI Engineer • Frontend Developer • Graphic Designer
 
-I build **AI-powered applications, modern web experiences, and practical software solutions** with a focus on clean interfaces, scalable backends, and intelligent systems.
+Building **AI-powered products, modern web experiences, and purposeful digital designs.**
 
-<a href="https://linkedin.com/in/rana-fahar-inam-156034363">LinkedIn</a> •
-<a href="mailto:ranafaharinam@gmail.com">Email</a> •
-<a href="https://github.com/Rana-fahar-26">GitHub</a>
+<a href="https://portfolio-n8h1.vercel.app">Portfolio</a> •
+<a href="https://www.linkedin.com/in/rana-fahar-inam-156034363/">LinkedIn</a> •
+<a href="mailto:ranafaharinam@gmail.com">Email</a>
 
 </div>
 
 ---
 
-## 🚀 About Me
+## 👨‍💻 About Me
 
-- 🎓 **BS Computer Science** student at Riphah International University, Sahiwal
-- 💼 **AI Engineer Intern** at Punjab Information Technology Board (PITB)
-- 🤖 Interested in **Artificial Intelligence, Generative AI, and intelligent applications**
-- 🌐 Building with **frontend, backend, databases, APIs, and cloud technologies**
-- 🧠 Strong foundation in **Data Structures, Algorithms, OOP, and Graph Computing**
-- 📱 Experienced with **Flutter and Firebase** for application development
-- 🎯 Currently focused on building projects that combine **AI + full-stack engineering**
+I'm a **Computer Science student and AI-focused developer** who enjoys turning ideas into useful products.
+
+My work sits at the intersection of:
+
+- 🤖 Artificial Intelligence & AI Automation
+- 🌐 Frontend & Full-Stack Development
+- 🎨 Graphic & Digital Design
+- 🧠 Algorithms, Data Structures & Problem Solving
+- ☁️ Cloud, APIs & Application Architecture
+
+I'm currently focused on building practical AI applications, improving my engineering skills, and creating polished digital experiences.
+
+---
+
+## 🚀 What I Build
+
+| Area | Focus |
+|---|---|
+| 🤖 AI Engineering | AI applications, LLM workflows, agents & automation |
+| 🌐 Web Development | React, JavaScript, APIs & responsive interfaces |
+| 🎨 Digital Design | Branding, social media creatives & visual systems |
+| 🗄️ Backend & Data | APIs, databases, authentication & application logic |
+| ☁️ Cloud & DevOps | Docker, deployment & cloud-based architectures |
 
 ---
 
 ## 🛠️ Tech Stack
 
 ### Languages
+![Python](https://skillicons.dev/icons?i=python,cpp,js,dart,php,html,css)
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+### Frameworks & Development
+![React](https://skillicons.dev/icons?i=react,vite,flutter,tailwind,bootstrap,nodejs,express,flask)
 
-### Frontend & App Development
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-
-### Backend, Data & Cloud
-
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Neo4j](https://img.shields.io/badge/Neo4j-008CC1?style=for-the-badge&logo=neo4j&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-
-### Tools
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+### Data, AI & Infrastructure
+![Tools](https://skillicons.dev/icons?i=mongodb,mysql,postgres,neo4j,firebase,docker,git,github)
 
 ---
 
-## ⭐ Featured Projects
+## ⭐ Featured Work
 
-### ✈️ AeroGraph — Airline Route Graph Explorer
+### 🤖 UniPilot AI
+**Personal AI University Assistant**
 
-An interactive graph analytics platform that models airports as nodes and airline routes as edges.
+An AI-powered academic SaaS concept designed to act as a personal teacher and academic workspace.
 
-**Tech:** Python • Flask • MongoDB • Neo4j • D3.js • Docker
+**Core capabilities:** AI tutoring • assignment automation • project assistance • presentation generation • document intelligence • study planning • quizzes • AI automation
 
-**Highlights:**
-- Interactive airline network visualization
-- Shortest-path analysis using graph algorithms
-- Airport and route search
-- Connectivity and hub analytics
-- REST API architecture
+### 🎨 FAHAR STUDIO AI MARKETING MANAGER
+**AI-Powered Marketing Automation SaaS**
 
-🔗 [View Project](https://github.com/Rana-fahar-26/Airline-Route-Graph-Explorer)
+A product-focused SaaS platform designed to help businesses manage marketing workflows with AI, content generation, social-media architecture, analytics and automation.
 
----
+**Focus:** AI agents • automation • content workflows • social integrations • analytics • SaaS architecture
 
-### 📱 QR Attendance System
+### ✈️ Airline Route Graph Explorer
+**Interactive Graph Analytics Platform**
 
-A mobile attendance application built around QR-based attendance workflows and Firebase integration.
+A graph-based application for exploring airline networks, airports and routes.
 
-**Tech:** Flutter • Dart • Firebase
+**Tech:** Python • Flask • MongoDB • Neo4j • Graph Algorithms • D3.js
 
-**Focus:** Mobile UI • Authentication • Cloud backend • Real-time data
+[View Repository →](https://github.com/Rana-fahar-26/Airline-Route-Graph-Explorer)
 
----
+### 🌐 Cloud-Based Esports Network Infrastructure
+**Cisco Packet Tracer Networking Project**
 
-### 🔎 Lost & Found Platform
+A simulated esports network architecture focused on segmentation, routing, security, scalability and cloud-style game-server communication.
 
-A web platform designed to help users report, search, and manage lost-and-found items.
+**Tech:** Cisco Packet Tracer • VLANs • ACLs • NAT • Routing
 
-**Tech:** PHP • MySQL • HTML • CSS • JavaScript
-
-**Focus:** Full-stack web development • Database design • CRUD workflows
-
----
-
-## 🧠 Areas of Interest
-
-```text
-Artificial Intelligence      ████████████████████
-Full-Stack Development       ███████████████████
-Frontend Engineering         ██████████████████
-Graph Algorithms             ████████████████
-Generative AI                ████████████████
-Cloud & Deployment            ██████████████
-Mobile Development           ██████████████
-```
-
----
-
-## 📚 Currently Learning
-
-- 🤖 AI engineering and LLM-powered applications
-- 🧩 AI agents and automation workflows
-- 🌐 Modern full-stack application architecture
-- ☁️ Cloud deployment and scalable infrastructure
-- 🎨 Professional UI/UX and frontend engineering
+[View Repository →](https://github.com/Rana-fahar-26/Cloud-Based-Esports-Network-Infrastructure)
 
 ---
 
 ## 💼 Experience
 
-### Punjab Information Technology Board — AI Engineer Intern
+### Punjab Information Technology Board (PITB)
+**AI Engineer Intern · 2026 – Present**
 
-**July 2026 – Present**
-
-Working in an AI-focused engineering environment and developing practical skills in modern software and artificial-intelligence workflows.
+Developing practical experience with AI-focused software workflows, modern application development and intelligent systems.
 
 ---
 
 ## 🎓 Education
 
 **Riphah International University — Sahiwal**  
-BS Computer Science · 2023 – 2027
+BS Computer Science · 2023–2027
 
-**Divisional Public School & College — Sahiwal**  
-Intermediate · 2021 – 2023
+---
+
+## 📌 Current Focus
+
+- LLM-powered applications
+- AI agents and automation
+- RAG and document intelligence
+- Full-stack SaaS architecture
+- Modern frontend engineering
+- Professional digital design
+
+---
+
+## 📊 GitHub Activity
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=Rana-fahar-26&show_icons=true&hide_border=true&rank_icon=github&theme=transparent" height="170" alt="GitHub statistics"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rana-fahar-26&layout=compact&hide_border=true&theme=transparent" height="170" alt="Top languages"/>
+
+</div>
 
 ---
 
 ## 🤝 Let's Connect
 
-I'm interested in **AI engineering, full-stack development, software projects, internships, and collaboration opportunities**.
+I'm open to **AI projects, frontend development, design collaborations, internships, freelance opportunities, and interesting software ideas.**
 
 <div align="center">
 
-📧 **Email:** ranafaharinam@gmail.com  
-💼 **LinkedIn:** [linkedin.com/in/rana-fahar-inam-156034363](https://linkedin.com/in/rana-fahar-inam-156034363)  
-🐙 **GitHub:** [github.com/Rana-fahar-26](https://github.com/Rana-fahar-26)
+[🌐 Portfolio](https://portfolio-n8h1.vercel.app) •
+[💼 LinkedIn](https://www.linkedin.com/in/rana-fahar-inam-156034363/) •
+[📧 Email](mailto:ranafaharinam@gmail.com)
 
-### ⭐ Thanks for visiting my profile!
+<br/><br/>
+
+**Thanks for visiting my profile. ⭐**
 
 </div>
