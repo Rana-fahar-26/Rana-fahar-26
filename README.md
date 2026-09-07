@@ -4,41 +4,100 @@
 
 ### AI Engineer • Frontend Developer • Graphic Designer
 
-Building **AI-powered products, modern web experiences, and purposeful digital designs.**
+**I build AI-powered products, modern web experiences, and creative digital solutions.**
 
-<a href="https://portfolio-n8h1.vercel.app">Portfolio</a> •
-<a href="https://www.linkedin.com/in/rana-fahar-inam-156034363/">LinkedIn</a> •
-<a href="mailto:ranafaharinam@gmail.com">Email</a>
+<a href="https://portfolio-n8h1-6yr83898p-fahar-inam.vercel.app/">
+  <img src="https://img.shields.io/badge/🌐%20Portfolio-Visit%20Website-111827?style=for-the-badge" alt="Portfolio">
+</a>
+<a href="https://www.linkedin.com/in/rana-fahar-inam-156034363/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+</a>
+<a href="mailto:ranafaharinam@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
+</a>
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## 👋 About Me
 
-I'm a **Computer Science student and AI-focused developer** who enjoys turning ideas into useful products.
+I'm a **Computer Science student and AI-focused developer** passionate about turning ideas into useful products.
 
-My work sits at the intersection of:
+My work combines:
 
-- 🤖 Artificial Intelligence & AI Automation
+- 🤖 AI Engineering & Automation
 - 🌐 Frontend & Full-Stack Development
 - 🎨 Graphic & Digital Design
-- 🧠 Algorithms, Data Structures & Problem Solving
-- ☁️ Cloud, APIs & Application Architecture
+- 🧠 Algorithms & Problem Solving
+- ☁️ APIs, Databases & Cloud Technologies
 
-I'm currently focused on building practical AI applications, improving my engineering skills, and creating polished digital experiences.
+🎓 **BS Computer Science — Riphah International University, Sahiwal**  
+💼 **AI Engineer Intern — Punjab Information Technology Board (PITB)**
 
 ---
 
-## 🚀 What I Build
+# 🌟 My Work
 
-| Area | Focus |
-|---|---|
-| 🤖 AI Engineering | AI applications, LLM workflows, agents & automation |
-| 🌐 Web Development | React, JavaScript, APIs & responsive interfaces |
-| 🎨 Digital Design | Branding, social media creatives & visual systems |
-| 🗄️ Backend & Data | APIs, databases, authentication & application logic |
-| ☁️ Cloud & DevOps | Docker, deployment & cloud-based architectures |
+> **My portfolio is the primary showcase of my work.**  
+> Explore my complete skills, experience, projects and creative work there.
+
+<div align="center">
+
+### 🌐 Portfolio
+
+**Fahar Inam Rana — Personal Portfolio**
+
+AI Engineering • Frontend Development • Graphic Design • Digital Experiences
+
+<a href="https://portfolio-n8h1-6yr83898p-fahar-inam.vercel.app/">
+<img src="https://img.shields.io/badge/OPEN%20PORTFOLIO-Visit%20Website-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Open Portfolio">
+</a>
+
+</div>
+
+---
+
+## 🚀 Featured Projects
+
+### ✈️ Airline Route Graph Explorer
+**Interactive graph analytics platform for airline networks, airports and routes.**
+
+**Tech:** Python • Flask • MongoDB • Neo4j • D3.js • Graph Algorithms
+
+<a href="https://github.com/Rana-fahar-26/Airline-Route-Graph-Explorer">View Project →</a>
+
+---
+
+### 🌐 Cloud-Based Esports Network Infrastructure
+**Cisco Packet Tracer network architecture focused on segmentation, routing, security and scalability.**
+
+**Tech:** Cisco Packet Tracer • VLANs • ACLs • NAT • Routing
+
+<a href="https://github.com/Rana-fahar-26/Cloud-Based-Esports-Network-Infrastructure">View Project →</a>
+
+---
+
+### 🎨 Portfolio Website
+**My professional personal portfolio showcasing development, AI and design work.**
+
+**Tech:** React • Vite • Tailwind CSS • Framer Motion • Express.js
+
+<a href="https://github.com/Rana-fahar-26/Portfolio">View Source →</a> •
+<a href="https://portfolio-n8h1-6yr83898p-fahar-inam.vercel.app/">Live Website →</a>
+
+---
+
+## 🧩 Other Projects
+
+| Project | Technology | Focus |
+|---|---|---|
+| **QR Attendance System** | Flutter • Dart • Firebase | Mobile application |
+| **Lost & Found Platform** | PHP • MySQL • JavaScript | Full-stack web |
+| **Login Page** | HTML • CSS • JavaScript | Frontend UI |
+| **Admission Form** | HTML • CSS • PHP | Web forms |
+
+> I keep the profile focused on projects that best represent my current professional direction.
 
 ---
 
@@ -47,47 +106,26 @@ I'm currently focused on building practical AI applications, improving my engine
 ### Languages
 ![Python](https://skillicons.dev/icons?i=python,cpp,js,dart,php,html,css)
 
-### Frameworks & Development
-![React](https://skillicons.dev/icons?i=react,vite,flutter,tailwind,bootstrap,nodejs,express,flask)
+### Frontend & App Development
+![Frontend](https://skillicons.dev/icons?i=react,vite,tailwind,bootstrap,flutter)
 
-### Data, AI & Infrastructure
-![Tools](https://skillicons.dev/icons?i=mongodb,mysql,postgres,neo4j,firebase,docker,git,github)
+### Backend, Database & Cloud
+![Backend](https://skillicons.dev/icons?i=nodejs,express,flask,mongodb,mysql,postgres,neo4j,firebase,docker)
+
+### Tools
+![Tools](https://skillicons.dev/icons?i=git,github,vscode)
 
 ---
 
-## ⭐ Featured Work
+## 🎯 Current Focus
 
-### 🤖 UniPilot AI
-**Personal AI University Assistant**
-
-An AI-powered academic SaaS concept designed to act as a personal teacher and academic workspace.
-
-**Core capabilities:** AI tutoring • assignment automation • project assistance • presentation generation • document intelligence • study planning • quizzes • AI automation
-
-### 🎨 FAHAR STUDIO AI MARKETING MANAGER
-**AI-Powered Marketing Automation SaaS**
-
-A product-focused SaaS platform designed to help businesses manage marketing workflows with AI, content generation, social-media architecture, analytics and automation.
-
-**Focus:** AI agents • automation • content workflows • social integrations • analytics • SaaS architecture
-
-### ✈️ Airline Route Graph Explorer
-**Interactive Graph Analytics Platform**
-
-A graph-based application for exploring airline networks, airports and routes.
-
-**Tech:** Python • Flask • MongoDB • Neo4j • Graph Algorithms • D3.js
-
-[View Repository →](https://github.com/Rana-fahar-26/Airline-Route-Graph-Explorer)
-
-### 🌐 Cloud-Based Esports Network Infrastructure
-**Cisco Packet Tracer Networking Project**
-
-A simulated esports network architecture focused on segmentation, routing, security, scalability and cloud-style game-server communication.
-
-**Tech:** Cisco Packet Tracer • VLANs • ACLs • NAT • Routing
-
-[View Repository →](https://github.com/Rana-fahar-26/Cloud-Based-Esports-Network-Infrastructure)
+- AI-powered applications
+- AI agents & automation
+- LLM and RAG systems
+- Full-stack SaaS products
+- Modern React interfaces
+- Backend APIs & databases
+- Professional digital design
 
 ---
 
@@ -96,34 +134,17 @@ A simulated esports network architecture focused on segmentation, routing, secur
 ### Punjab Information Technology Board (PITB)
 **AI Engineer Intern · 2026 – Present**
 
-Developing practical experience with AI-focused software workflows, modern application development and intelligent systems.
+Building practical experience in AI-focused software development, intelligent workflows and modern application engineering.
 
 ---
 
-## 🎓 Education
-
-**Riphah International University — Sahiwal**  
-BS Computer Science · 2023–2027
-
----
-
-## 📌 Current Focus
-
-- LLM-powered applications
-- AI agents and automation
-- RAG and document intelligence
-- Full-stack SaaS architecture
-- Modern frontend engineering
-- Professional digital design
-
----
-
-## 📊 GitHub Activity
+## 📈 GitHub
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Rana-fahar-26&show_icons=true&hide_border=true&rank_icon=github&theme=transparent" height="170" alt="GitHub statistics"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rana-fahar-26&layout=compact&hide_border=true&theme=transparent" height="170" alt="Top languages"/>
+<img src="https://github-readme-stats.vercel.app/api?username=Rana-fahar-26&show_icons=true&hide_border=true&rank_icon=github&theme=transparent" height="170" alt="GitHub Stats">
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rana-fahar-26&layout=compact&hide_border=true&theme=transparent" height="170" alt="Top Languages">
 
 </div>
 
@@ -131,16 +152,16 @@ BS Computer Science · 2023–2027
 
 ## 🤝 Let's Connect
 
-I'm open to **AI projects, frontend development, design collaborations, internships, freelance opportunities, and interesting software ideas.**
+I'm open to **AI projects, frontend development, design collaborations, internships, freelance opportunities and product ideas.**
 
 <div align="center">
 
-[🌐 Portfolio](https://portfolio-n8h1.vercel.app) •
-[💼 LinkedIn](https://www.linkedin.com/in/rana-fahar-inam-156034363/) •
-[📧 Email](mailto:ranafaharinam@gmail.com)
+<a href="https://portfolio-n8h1-6yr83898p-fahar-inam.vercel.app/">🌐 Portfolio</a> •
+<a href="https://www.linkedin.com/in/rana-fahar-inam-156034363/">💼 LinkedIn</a> •
+<a href="mailto:ranafaharinam@gmail.com">📧 Email</a>
 
-<br/><br/>
+<br><br>
 
-**Thanks for visiting my profile. ⭐**
+**Thanks for visiting my GitHub profile. ⭐**
 
 </div>
